@@ -1,0 +1,601 @@
+ayar,kat,epoch,logloss,hit1,hit3,mrr
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,1,0.10464,0.80273,0.95710,0.88227
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,2,0.09929,0.82587,0.95726,0.89432
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,3,0.09379,0.84662,0.95972,0.90558
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,4,0.09072,0.85229,0.95944,0.90869
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,5,0.08981,0.85453,0.95988,0.90993
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,6,0.08932,0.85590,0.96021,0.91063
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,7,0.08904,0.85655,0.96010,0.91105
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,8,0.08885,0.85682,0.96026,0.91130
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,9,0.08868,0.85704,0.96021,0.91144
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,10,0.08855,0.85704,0.96026,0.91150
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,11,0.08846,0.85753,0.96032,0.91182
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,12,0.08841,0.85726,0.96021,0.91169
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,13,0.08835,0.85699,0.96026,0.91158
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,14,0.08831,0.85731,0.96026,0.91174
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,15,0.08826,0.85748,0.96021,0.91178
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,16,0.08819,0.85742,0.96015,0.91175
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,17,0.08814,0.85731,0.95999,0.91168
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,18,0.08811,0.85737,0.95983,0.91167
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,19,0.08807,0.85753,0.95993,0.91181
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,20,0.08802,0.85753,0.96004,0.91180
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,21,0.08800,0.85721,0.95993,0.91157
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,22,0.08796,0.85748,0.95993,0.91168
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,23,0.08796,0.85721,0.95999,0.91157
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,24,0.08793,0.85737,0.96021,0.91167
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,25,0.08791,0.85742,0.96037,0.91171
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,26,0.08790,0.85710,0.96043,0.91154
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,27,0.08788,0.85715,0.96037,0.91152
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,28,0.08784,0.85726,0.96059,0.91163
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,29,0.08782,0.85715,0.96059,0.91155
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,30,0.08782,0.85666,0.96064,0.91134
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,1,0.10173,0.81665,0.95882,0.89044
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,2,0.09662,0.84374,0.95915,0.90437
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,3,0.09044,0.86504,0.96072,0.91598
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,4,0.08774,0.86926,0.96316,0.91862
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,5,0.08686,0.87089,0.96386,0.91957
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,6,0.08632,0.87121,0.96381,0.91980
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,7,0.08603,0.87111,0.96348,0.91967
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,8,0.08583,0.87143,0.96348,0.91986
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,9,0.08567,0.87159,0.96359,0.91999
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,10,0.08555,0.87127,0.96370,0.91980
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,11,0.08548,0.87143,0.96365,0.91986
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,12,0.08541,0.87149,0.96359,0.91988
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,13,0.08535,0.87111,0.96359,0.91969
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,14,0.08531,0.87083,0.96359,0.91957
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,15,0.08526,0.87089,0.96365,0.91964
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,16,0.08522,0.87083,0.96381,0.91962
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,17,0.08519,0.87100,0.96365,0.91972
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,18,0.08517,0.87121,0.96348,0.91979
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,19,0.08515,0.87100,0.96343,0.91965
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,20,0.08513,0.87073,0.96332,0.91947
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,21,0.08511,0.87083,0.96337,0.91955
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,22,0.08509,0.87078,0.96348,0.91951
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,23,0.08504,0.87078,0.96332,0.91947
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,24,0.08501,0.87089,0.96359,0.91953
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,25,0.08497,0.87078,0.96343,0.91944
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,26,0.08497,0.87083,0.96343,0.91952
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,27,0.08494,0.87100,0.96354,0.91958
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,28,0.08493,0.87062,0.96343,0.91939
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,29,0.08490,0.87078,0.96348,0.91948
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,30,0.08486,0.87073,0.96370,0.91948
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,1,0.10770,0.80373,0.95489,0.88222
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,2,0.10202,0.82546,0.95544,0.89354
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,3,0.09566,0.84465,0.95721,0.90407
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,4,0.09308,0.84934,0.95864,0.90675
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,5,0.09225,0.84983,0.95908,0.90723
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,6,0.09178,0.85055,0.95886,0.90768
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,7,0.09148,0.85066,0.95908,0.90777
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,8,0.09133,0.84956,0.95902,0.90726
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,9,0.09120,0.84983,0.95952,0.90749
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,10,0.09106,0.85000,0.95914,0.90758
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,11,0.09099,0.85044,0.95914,0.90782
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,12,0.09094,0.85088,0.95925,0.90805
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,13,0.09087,0.85116,0.95902,0.90815
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,14,0.09082,0.85093,0.95897,0.90800
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,15,0.09079,0.85093,0.95891,0.90797
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,16,0.09073,0.85121,0.95886,0.90816
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,17,0.09068,0.85110,0.95880,0.90810
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,18,0.09066,0.85132,0.95886,0.90824
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,19,0.09062,0.85121,0.95886,0.90821
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,20,0.09057,0.85116,0.95908,0.90822
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,21,0.09055,0.85110,0.95902,0.90821
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,22,0.09052,0.85099,0.95902,0.90816
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,23,0.09051,0.85110,0.95897,0.90817
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,24,0.09047,0.85143,0.95891,0.90832
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,25,0.09044,0.85154,0.95897,0.90839
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,26,0.09042,0.85138,0.95902,0.90830
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,27,0.09043,0.85138,0.95914,0.90832
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,28,0.09041,0.85121,0.95919,0.90825
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,29,0.09040,0.85138,0.95925,0.90835
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,30,0.09039,0.85105,0.95930,0.90823
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,1,0.10454,0.80265,0.95539,0.88224
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,2,0.09920,0.82517,0.95616,0.89398
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,3,0.09326,0.84419,0.95807,0.90447
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,4,0.09062,0.85010,0.95949,0.90795
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,5,0.08978,0.85261,0.96015,0.90937
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,6,0.08938,0.85387,0.96037,0.91006
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,7,0.08917,0.85409,0.96047,0.91021
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,8,0.08899,0.85447,0.96053,0.91041
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,9,0.08889,0.85485,0.96047,0.91058
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,10,0.08882,0.85513,0.96069,0.91077
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,11,0.08872,0.85491,0.96086,0.91065
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,12,0.08864,0.85513,0.96086,0.91074
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,13,0.08859,0.85496,0.96080,0.91065
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,14,0.08853,0.85540,0.96069,0.91086
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,15,0.08846,0.85524,0.96037,0.91072
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,16,0.08845,0.85518,0.96047,0.91069
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,17,0.08841,0.85529,0.96053,0.91079
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,18,0.08838,0.85518,0.96042,0.91074
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,19,0.08835,0.85524,0.96047,0.91071
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,20,0.08831,0.85578,0.96042,0.91100
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,21,0.08829,0.85551,0.96037,0.91087
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,22,0.08826,0.85567,0.96058,0.91096
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,23,0.08825,0.85551,0.96064,0.91084
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,24,0.08824,0.85540,0.96058,0.91082
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,25,0.08823,0.85573,0.96075,0.91102
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,26,0.08821,0.85567,0.96086,0.91103
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,27,0.08822,0.85546,0.96069,0.91089
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,28,0.08822,0.85535,0.96091,0.91093
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,29,0.08821,0.85540,0.96080,0.91095
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,30,0.08820,0.85540,0.96064,0.91096
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,1,0.10140,0.81112,0.95768,0.88674
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,2,0.09611,0.83332,0.95848,0.89828
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,3,0.09037,0.84998,0.95976,0.90739
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,4,0.08771,0.85723,0.96099,0.91137
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,5,0.08678,0.85809,0.96088,0.91192
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,6,0.08634,0.85889,0.96077,0.91246
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,7,0.08608,0.85985,0.96088,0.91301
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,8,0.08593,0.85905,0.96099,0.91264
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,9,0.08582,0.85948,0.96093,0.91285
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,10,0.08575,0.85964,0.96125,0.91295
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,11,0.08567,0.85974,0.96136,0.91299
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,12,0.08560,0.86060,0.96147,0.91342
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,13,0.08556,0.86086,0.96136,0.91356
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,14,0.08546,0.86054,0.96136,0.91336
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,15,0.08542,0.86054,0.96120,0.91335
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,16,0.08535,0.86086,0.96125,0.91355
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,17,0.08529,0.86081,0.96136,0.91354
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,18,0.08524,0.86092,0.96136,0.91361
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,19,0.08519,0.86081,0.96141,0.91360
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,20,0.08516,0.86070,0.96125,0.91353
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,21,0.08511,0.86097,0.96115,0.91366
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,22,0.08509,0.86102,0.96115,0.91374
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,23,0.08507,0.86097,0.96109,0.91372
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,24,0.08506,0.86097,0.96115,0.91375
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,25,0.08506,0.86102,0.96115,0.91376
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,26,0.08504,0.86108,0.96131,0.91380
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,27,0.08504,0.86081,0.96125,0.91365
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,28,0.08501,0.86113,0.96125,0.91380
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,29,0.08500,0.86118,0.96125,0.91382
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,30,0.08499,0.86113,0.96125,0.91376
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,1,0.10464,0.80257,0.95710,0.88220
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,2,0.09931,0.82576,0.95742,0.89426
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,3,0.09383,0.84612,0.95972,0.90532
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,4,0.09077,0.85229,0.95944,0.90866
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,5,0.08985,0.85431,0.95961,0.90983
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,6,0.08938,0.85579,0.96037,0.91060
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,7,0.08908,0.85639,0.96010,0.91098
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,8,0.08889,0.85671,0.96026,0.91123
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,9,0.08874,0.85650,0.96037,0.91123
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,10,0.08860,0.85699,0.96059,0.91152
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,11,0.08848,0.85731,0.96070,0.91168
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,12,0.08841,0.85726,0.96081,0.91168
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,13,0.08835,0.85693,0.96075,0.91151
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,14,0.08829,0.85682,0.96081,0.91147
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,15,0.08827,0.85710,0.96081,0.91160
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,16,0.08822,0.85688,0.96075,0.91148
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,17,0.08819,0.85688,0.96059,0.91148
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,18,0.08819,0.85693,0.96086,0.91151
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,19,0.08818,0.85715,0.96086,0.91162
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,20,0.08812,0.85704,0.96064,0.91157
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,21,0.08810,0.85693,0.96081,0.91152
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,22,0.08810,0.85710,0.96070,0.91160
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,23,0.08809,0.85748,0.96037,0.91175
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,24,0.08808,0.85721,0.96037,0.91169
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,25,0.08805,0.85731,0.96043,0.91177
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,26,0.08803,0.85721,0.96043,0.91171
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,27,0.08804,0.85748,0.96037,0.91183
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,28,0.08801,0.85704,0.96043,0.91159
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,29,0.08800,0.85721,0.96021,0.91164
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,30,0.08798,0.85748,0.96032,0.91176
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,1,0.10174,0.81628,0.95893,0.89027
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,2,0.09668,0.84320,0.95904,0.90411
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,3,0.09057,0.86488,0.96050,0.91588
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,4,0.08780,0.86926,0.96300,0.91861
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,5,0.08688,0.87046,0.96381,0.91926
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,6,0.08641,0.87116,0.96365,0.91975
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,7,0.08614,0.87116,0.96354,0.91969
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,8,0.08590,0.87154,0.96386,0.91987
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,9,0.08573,0.87170,0.96354,0.91991
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,10,0.08564,0.87143,0.96348,0.91979
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,11,0.08555,0.87132,0.96359,0.91974
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,12,0.08546,0.87121,0.96321,0.91968
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,13,0.08543,0.87094,0.96327,0.91955
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,14,0.08538,0.87111,0.96327,0.91964
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,15,0.08532,0.87078,0.96321,0.91944
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,16,0.08530,0.87083,0.96316,0.91946
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,17,0.08527,0.87046,0.96310,0.91923
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,18,0.08524,0.87073,0.96310,0.91939
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,19,0.08520,0.87078,0.96321,0.91948
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,20,0.08518,0.87094,0.96316,0.91956
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,21,0.08517,0.87100,0.96310,0.91958
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,22,0.08513,0.87105,0.96300,0.91960
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,23,0.08513,0.87100,0.96283,0.91955
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,24,0.08511,0.87111,0.96289,0.91960
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,25,0.08511,0.87100,0.96278,0.91957
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,26,0.08510,0.87094,0.96305,0.91958
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,27,0.08508,0.87116,0.96321,0.91971
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,28,0.08508,0.87111,0.96327,0.91971
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,29,0.08505,0.87105,0.96310,0.91966
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,30,0.08502,0.87100,0.96316,0.91966
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,1,0.10770,0.80389,0.95494,0.88229
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,2,0.10207,0.82485,0.95544,0.89328
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,3,0.09576,0.84404,0.95704,0.90376
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,4,0.09306,0.84911,0.95842,0.90662
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,5,0.09222,0.84956,0.95897,0.90703
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,6,0.09172,0.85016,0.95853,0.90742
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,7,0.09141,0.84972,0.95897,0.90728
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,8,0.09127,0.85016,0.95930,0.90752
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,9,0.09116,0.84978,0.95919,0.90730
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,10,0.09105,0.85016,0.95952,0.90758
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,11,0.09099,0.85077,0.95936,0.90789
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,12,0.09091,0.85044,0.95947,0.90775
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,13,0.09085,0.85077,0.95941,0.90796
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,14,0.09078,0.85082,0.95930,0.90797
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,15,0.09075,0.85099,0.95930,0.90808
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,16,0.09071,0.85105,0.95925,0.90813
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,17,0.09068,0.85082,0.95936,0.90801
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,18,0.09066,0.85121,0.95958,0.90824
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,19,0.09061,0.85127,0.95941,0.90822
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,20,0.09059,0.85165,0.95969,0.90844
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,21,0.09057,0.85143,0.95947,0.90832
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,22,0.09055,0.85149,0.95952,0.90837
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,23,0.09053,0.85182,0.95952,0.90853
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,24,0.09050,0.85204,0.95963,0.90863
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,25,0.09051,0.85198,0.95958,0.90863
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,26,0.09049,0.85182,0.95952,0.90855
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,27,0.09049,0.85165,0.95958,0.90847
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,28,0.09045,0.85182,0.95969,0.90850
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,29,0.09046,0.85176,0.95969,0.90848
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,30,0.09048,0.85132,0.95969,0.90825
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,1,0.10455,0.80232,0.95545,0.88208
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,2,0.09924,0.82435,0.95610,0.89354
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,3,0.09331,0.84398,0.95812,0.90440
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,4,0.09064,0.84993,0.95955,0.90784
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,5,0.08982,0.85190,0.96037,0.90909
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,6,0.08943,0.85343,0.96026,0.90992
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,7,0.08922,0.85365,0.96058,0.91003
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,8,0.08904,0.85409,0.96075,0.91024
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,9,0.08890,0.85469,0.96069,0.91051
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,10,0.08880,0.85475,0.96058,0.91050
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,11,0.08875,0.85480,0.96053,0.91053
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,12,0.08871,0.85458,0.96058,0.91045
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,13,0.08865,0.85469,0.96042,0.91049
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,14,0.08863,0.85436,0.96053,0.91039
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,15,0.08859,0.85464,0.96086,0.91058
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,16,0.08857,0.85436,0.96080,0.91040
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,17,0.08854,0.85431,0.96091,0.91036
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,18,0.08852,0.85453,0.96086,0.91047
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,19,0.08850,0.85464,0.96069,0.91054
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,20,0.08847,0.85464,0.96080,0.91055
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,21,0.08845,0.85447,0.96047,0.91043
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,22,0.08845,0.85453,0.96086,0.91050
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,23,0.08842,0.85464,0.96075,0.91054
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,24,0.08838,0.85491,0.96091,0.91069
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,25,0.08838,0.85480,0.96091,0.91066
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,26,0.08837,0.85442,0.96086,0.91049
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,27,0.08837,0.85453,0.96080,0.91050
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,28,0.08834,0.85425,0.96102,0.91039
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,29,0.08832,0.85436,0.96091,0.91046
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,30,0.08829,0.85442,0.96086,0.91049
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,1,0.10140,0.81102,0.95784,0.88672
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,2,0.09617,0.83306,0.95853,0.89821
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,3,0.09047,0.84939,0.95976,0.90710
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,4,0.08776,0.85691,0.96093,0.91127
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,5,0.08682,0.85803,0.96083,0.91191
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,6,0.08635,0.85841,0.96104,0.91225
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,7,0.08609,0.85910,0.96109,0.91265
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,8,0.08591,0.85873,0.96099,0.91247
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,9,0.08580,0.85900,0.96120,0.91264
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,10,0.08571,0.85878,0.96136,0.91255
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,11,0.08562,0.85884,0.96147,0.91259
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,12,0.08558,0.85921,0.96136,0.91272
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,13,0.08553,0.85910,0.96141,0.91266
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,14,0.08546,0.85942,0.96147,0.91284
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,15,0.08541,0.85964,0.96136,0.91291
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,16,0.08535,0.85937,0.96141,0.91280
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,17,0.08532,0.85958,0.96157,0.91301
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,18,0.08527,0.85980,0.96163,0.91316
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,19,0.08526,0.85958,0.96163,0.91303
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,20,0.08524,0.85937,0.96157,0.91291
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,21,0.08521,0.85948,0.96141,0.91297
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,22,0.08518,0.85969,0.96163,0.91307
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,23,0.08517,0.85985,0.96168,0.91319
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,24,0.08515,0.85964,0.96168,0.91307
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,25,0.08514,0.85964,0.96152,0.91309
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,26,0.08513,0.85942,0.96141,0.91295
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,27,0.08512,0.85958,0.96136,0.91299
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,28,0.08512,0.85969,0.96147,0.91306
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,29,0.08510,0.85974,0.96152,0.91311
+"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,30,0.08509,0.85974,0.96152,0.91312
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,1,0.09142,0.85104,0.95830,0.90770
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,2,0.08923,0.85568,0.95955,0.91044
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,3,0.08874,0.85600,0.95983,0.91064
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,4,0.08844,0.85715,0.95983,0.91121
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,5,0.08834,0.85797,0.96059,0.91181
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,6,0.08814,0.85797,0.96048,0.91182
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,7,0.08807,0.85852,0.96010,0.91206
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,8,0.08796,0.85846,0.96010,0.91203
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,9,0.08794,0.85852,0.96075,0.91215
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,10,0.08783,0.85819,0.96075,0.91199
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,11,0.08783,0.85862,0.96032,0.91219
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,12,0.08775,0.85868,0.96053,0.91227
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,13,0.08776,0.85922,0.96048,0.91256
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,14,0.08777,0.85906,0.96043,0.91250
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,15,0.08771,0.85906,0.96026,0.91248
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,16,0.08765,0.85857,0.96070,0.91231
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,17,0.08765,0.85873,0.96070,0.91237
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,18,0.08762,0.85846,0.96037,0.91215
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,19,0.08761,0.85841,0.96048,0.91207
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,20,0.08762,0.85862,0.96043,0.91217
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,21,0.08761,0.85906,0.96081,0.91250
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,22,0.08762,0.85917,0.96081,0.91248
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,23,0.08760,0.85879,0.96081,0.91229
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,24,0.08751,0.85901,0.96075,0.91239
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,25,0.08751,0.85841,0.96092,0.91217
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,26,0.08752,0.85917,0.96070,0.91253
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,27,0.08760,0.85813,0.96081,0.91192
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,28,0.08754,0.85841,0.96075,0.91210
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,29,0.08753,0.85857,0.96059,0.91217
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,30,0.08758,0.85895,0.96064,0.91233
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,1,0.08819,0.86558,0.96088,0.91624
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,2,0.08647,0.86926,0.96267,0.91849
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,3,0.08611,0.86943,0.96278,0.91862
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,4,0.08583,0.86981,0.96310,0.91884
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,5,0.08550,0.86959,0.96375,0.91890
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,6,0.08531,0.86959,0.96451,0.91899
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,7,0.08520,0.87024,0.96451,0.91932
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,8,0.08514,0.87046,0.96462,0.91959
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,9,0.08504,0.86991,0.96467,0.91926
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,10,0.08494,0.87018,0.96467,0.91937
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,11,0.08497,0.86981,0.96467,0.91922
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,12,0.08488,0.87013,0.96467,0.91938
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,13,0.08477,0.86986,0.96473,0.91934
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,14,0.08470,0.87094,0.96457,0.91989
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,15,0.08473,0.87040,0.96505,0.91959
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,16,0.08465,0.87056,0.96462,0.91957
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,17,0.08460,0.87002,0.96484,0.91928
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,18,0.08456,0.87018,0.96495,0.91938
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,19,0.08453,0.87002,0.96473,0.91930
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,20,0.08443,0.86953,0.96467,0.91907
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,21,0.08447,0.86975,0.96478,0.91914
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,22,0.08444,0.87040,0.96495,0.91955
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,23,0.08440,0.86975,0.96457,0.91913
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,24,0.08434,0.87046,0.96467,0.91962
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,25,0.08430,0.86986,0.96495,0.91936
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,26,0.08430,0.87008,0.96473,0.91938
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,27,0.08426,0.87013,0.96467,0.91943
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,28,0.08436,0.86991,0.96505,0.91942
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,29,0.08424,0.87013,0.96484,0.91946
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,30,0.08421,0.86948,0.96462,0.91913
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,1,0.09437,0.84536,0.95792,0.90462
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,2,0.09209,0.84873,0.95836,0.90653
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,3,0.09154,0.84967,0.95886,0.90714
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,4,0.09110,0.84895,0.95902,0.90687
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,5,0.09084,0.84878,0.95930,0.90692
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,6,0.09061,0.84911,0.95941,0.90714
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,7,0.09060,0.84862,0.95952,0.90691
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,8,0.09046,0.84945,0.95963,0.90732
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,9,0.09042,0.85000,0.95936,0.90756
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,10,0.09029,0.84945,0.95963,0.90728
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,11,0.09026,0.84873,0.95963,0.90691
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,12,0.09025,0.84939,0.95952,0.90736
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,13,0.09015,0.84994,0.95947,0.90761
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,14,0.09012,0.84900,0.96013,0.90724
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,15,0.09011,0.84911,0.96018,0.90729
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,16,0.09005,0.84895,0.95996,0.90720
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,17,0.09008,0.84895,0.96002,0.90722
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,18,0.09006,0.84873,0.96013,0.90716
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,19,0.09003,0.84801,0.96002,0.90676
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,20,0.08999,0.84867,0.96013,0.90709
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,21,0.08994,0.84950,0.96002,0.90752
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,22,0.08987,0.84884,0.96002,0.90718
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,23,0.08989,0.84934,0.95985,0.90742
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,24,0.08983,0.84895,0.96007,0.90726
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,25,0.08983,0.84889,0.95980,0.90723
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,26,0.08987,0.84823,0.95991,0.90690
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,27,0.08993,0.84796,0.95985,0.90675
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,28,0.08992,0.84840,0.96002,0.90692
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,29,0.08991,0.84845,0.95996,0.90695
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,30,0.08991,0.84829,0.95963,0.90683
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,1,0.09209,0.84562,0.95807,0.90519
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,2,0.08993,0.85354,0.95987,0.90953
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,3,0.08937,0.85491,0.95960,0.91036
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,4,0.08899,0.85551,0.96026,0.91085
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,5,0.08889,0.85666,0.96058,0.91138
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,6,0.08861,0.85557,0.96064,0.91094
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,7,0.08847,0.85639,0.96053,0.91139
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,8,0.08843,0.85622,0.96042,0.91126
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,9,0.08836,0.85606,0.96075,0.91125
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,10,0.08831,0.85611,0.96069,0.91127
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,11,0.08826,0.85600,0.96080,0.91123
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,12,0.08819,0.85606,0.96058,0.91123
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,13,0.08811,0.85628,0.96053,0.91134
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,14,0.08814,0.85649,0.96069,0.91140
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,15,0.08800,0.85649,0.96047,0.91138
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,16,0.08803,0.85628,0.96037,0.91124
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,17,0.08800,0.85644,0.96086,0.91143
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,18,0.08796,0.85682,0.96091,0.91158
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,19,0.08791,0.85726,0.96047,0.91173
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,20,0.08788,0.85742,0.95998,0.91171
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,21,0.08790,0.85682,0.96042,0.91148
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,22,0.08779,0.85633,0.96064,0.91124
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,23,0.08784,0.85633,0.96058,0.91124
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,24,0.08777,0.85584,0.96053,0.91101
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,25,0.08783,0.85682,0.96053,0.91144
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,26,0.08783,0.85726,0.96042,0.91164
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,27,0.08791,0.85693,0.96026,0.91146
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,28,0.08795,0.85682,0.96020,0.91135
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,29,0.08792,0.85671,0.96015,0.91129
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,30,0.08791,0.85606,0.96004,0.91092
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,1,0.08862,0.85473,0.95992,0.90999
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,2,0.08671,0.85852,0.96072,0.91218
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,3,0.08624,0.85862,0.96056,0.91230
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,4,0.08578,0.85921,0.96067,0.91267
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,5,0.08558,0.86006,0.96093,0.91318
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,6,0.08543,0.86038,0.96077,0.91321
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,7,0.08521,0.86102,0.96099,0.91360
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,8,0.08512,0.86076,0.96120,0.91351
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,9,0.08498,0.86161,0.96088,0.91392
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,10,0.08489,0.86113,0.96088,0.91370
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,11,0.08477,0.86134,0.96083,0.91379
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,12,0.08470,0.86140,0.96088,0.91383
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,13,0.08464,0.86140,0.96067,0.91382
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,14,0.08463,0.86118,0.96077,0.91374
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,15,0.08456,0.86156,0.96109,0.91390
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,16,0.08454,0.86150,0.96115,0.91393
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,17,0.08454,0.86145,0.96109,0.91388
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,18,0.08448,0.86177,0.96136,0.91405
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,19,0.08445,0.86198,0.96125,0.91415
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,20,0.08448,0.86214,0.96104,0.91421
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,21,0.08444,0.86193,0.96141,0.91415
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,22,0.08443,0.86241,0.96147,0.91441
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,23,0.08444,0.86257,0.96141,0.91449
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,24,0.08440,0.86220,0.96152,0.91431
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,25,0.08438,0.86214,0.96131,0.91429
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,26,0.08442,0.86241,0.96141,0.91436
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,27,0.08440,0.86262,0.96136,0.91449
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,28,0.08432,0.86262,0.96168,0.91453
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,29,0.08435,0.86257,0.96136,0.91447
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,30,0.08441,0.86220,0.96136,0.91430
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,1,0.09152,0.85044,0.95830,0.90738
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,2,0.08923,0.85584,0.95944,0.91046
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,3,0.08865,0.85606,0.95912,0.91063
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,4,0.08840,0.85693,0.95944,0.91117
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,5,0.08819,0.85753,0.95988,0.91163
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,6,0.08809,0.85808,0.96015,0.91192
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,7,0.08797,0.85797,0.96048,0.91188
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,8,0.08786,0.85835,0.96075,0.91213
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,9,0.08790,0.85868,0.96075,0.91232
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,10,0.08789,0.85906,0.96053,0.91257
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,11,0.08779,0.85928,0.95993,0.91256
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,12,0.08785,0.85928,0.96015,0.91253
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,13,0.08783,0.85933,0.96010,0.91259
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,14,0.08777,0.85944,0.95972,0.91254
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,15,0.08769,0.85912,0.95983,0.91242
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,16,0.08766,0.85895,0.95983,0.91233
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,17,0.08759,0.85933,0.95999,0.91254
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,18,0.08763,0.85939,0.95993,0.91256
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,19,0.08758,0.85906,0.96026,0.91244
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,20,0.08760,0.85884,0.96010,0.91237
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,21,0.08752,0.85879,0.95983,0.91227
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,22,0.08751,0.85879,0.95999,0.91228
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,23,0.08747,0.85879,0.95983,0.91226
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,24,0.08750,0.85912,0.95988,0.91245
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,25,0.08750,0.85961,0.95993,0.91266
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,26,0.08749,0.85912,0.96032,0.91239
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,27,0.08747,0.85873,0.96026,0.91222
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,28,0.08744,0.85961,0.96037,0.91264
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,29,0.08744,0.85879,0.96021,0.91226
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0,30,0.08732,0.85928,0.95999,0.91250
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,1,0.08825,0.86569,0.96083,0.91625
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,2,0.08656,0.86959,0.96300,0.91862
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,3,0.08627,0.86953,0.96289,0.91865
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,4,0.08594,0.86905,0.96348,0.91843
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,5,0.08559,0.86953,0.96397,0.91879
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,6,0.08544,0.86910,0.96440,0.91866
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,7,0.08535,0.86953,0.96408,0.91893
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,8,0.08524,0.86888,0.96435,0.91863
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,9,0.08506,0.86943,0.96451,0.91893
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,10,0.08489,0.86926,0.96500,0.91889
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,11,0.08488,0.86899,0.96478,0.91877
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,12,0.08485,0.86888,0.96484,0.91870
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,13,0.08480,0.86872,0.96500,0.91869
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,14,0.08473,0.86867,0.96478,0.91863
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,15,0.08459,0.86905,0.96478,0.91885
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,16,0.08455,0.86867,0.96484,0.91869
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,17,0.08451,0.86829,0.96473,0.91855
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,18,0.08440,0.86883,0.96505,0.91881
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,19,0.08445,0.86829,0.96505,0.91853
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,20,0.08439,0.86878,0.96505,0.91881
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,21,0.08436,0.86840,0.96538,0.91861
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,22,0.08434,0.86910,0.96495,0.91892
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,23,0.08430,0.86932,0.96527,0.91900
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,24,0.08428,0.86829,0.96495,0.91846
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,25,0.08426,0.86894,0.96473,0.91882
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,26,0.08418,0.86867,0.96495,0.91866
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,27,0.08412,0.86899,0.96462,0.91884
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,28,0.08413,0.86888,0.96457,0.91877
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,29,0.08410,0.86894,0.96435,0.91880
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",1,30,0.08412,0.86888,0.96440,0.91879
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,1,0.09440,0.84509,0.95809,0.90448
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,2,0.09218,0.84741,0.95891,0.90601
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,3,0.09153,0.84862,0.95914,0.90677
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,4,0.09119,0.84895,0.95930,0.90694
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,5,0.09098,0.84851,0.95919,0.90679
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,6,0.09074,0.84834,0.95930,0.90670
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,7,0.09057,0.84945,0.95941,0.90731
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,8,0.09052,0.84906,0.95902,0.90708
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,9,0.09033,0.84900,0.95930,0.90719
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,10,0.09026,0.84956,0.95963,0.90750
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,11,0.09024,0.84873,0.95974,0.90710
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,12,0.09027,0.84851,0.95980,0.90703
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,13,0.09017,0.84867,0.95974,0.90708
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,14,0.09009,0.84867,0.95996,0.90710
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,15,0.09005,0.84923,0.95991,0.90736
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,16,0.09008,0.84878,0.96018,0.90720
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,17,0.09004,0.84939,0.96002,0.90753
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,18,0.09006,0.84895,0.96024,0.90736
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,19,0.09004,0.84961,0.96007,0.90763
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,20,0.08999,0.84917,0.96013,0.90745
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,21,0.09001,0.84911,0.96007,0.90739
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,22,0.08998,0.84900,0.95969,0.90731
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,23,0.09002,0.84867,0.95996,0.90710
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,24,0.09002,0.84862,0.96013,0.90711
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,25,0.09000,0.84889,0.96013,0.90731
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,26,0.08994,0.84862,0.96007,0.90717
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,27,0.08998,0.84895,0.95996,0.90724
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,28,0.08988,0.84873,0.96002,0.90716
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,29,0.08991,0.84895,0.95991,0.90724
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",2,30,0.08986,0.84939,0.96007,0.90741
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,1,0.09228,0.84403,0.95812,0.90440
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,2,0.08988,0.85425,0.95922,0.90989
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,3,0.08934,0.85518,0.96009,0.91056
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,4,0.08910,0.85573,0.96004,0.91099
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,5,0.08892,0.85595,0.96075,0.91120
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,6,0.08878,0.85606,0.96064,0.91119
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,7,0.08873,0.85518,0.96037,0.91071
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,8,0.08870,0.85584,0.96080,0.91117
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,9,0.08851,0.85567,0.96053,0.91108
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,10,0.08842,0.85578,0.96086,0.91123
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,11,0.08837,0.85606,0.96091,0.91138
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,12,0.08835,0.85633,0.96113,0.91153
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,13,0.08808,0.85649,0.96124,0.91164
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,14,0.08804,0.85589,0.96108,0.91132
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,15,0.08802,0.85644,0.96119,0.91161
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,16,0.08808,0.85715,0.96080,0.91189
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,17,0.08795,0.85633,0.96113,0.91151
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,18,0.08792,0.85644,0.96113,0.91152
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,19,0.08787,0.85682,0.96102,0.91175
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,20,0.08787,0.85633,0.96086,0.91141
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,21,0.08793,0.85644,0.96075,0.91142
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,22,0.08787,0.85595,0.96037,0.91117
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,23,0.08786,0.85628,0.96064,0.91132
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,24,0.08786,0.85639,0.96069,0.91140
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,25,0.08781,0.85617,0.96102,0.91129
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,26,0.08780,0.85639,0.96075,0.91139
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,27,0.08786,0.85649,0.96091,0.91148
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,28,0.08779,0.85671,0.96097,0.91157
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,29,0.08773,0.85704,0.96075,0.91177
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",3,30,0.08782,0.85682,0.96080,0.91164
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,1,0.08862,0.85457,0.95997,0.90989
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,2,0.08681,0.85729,0.96045,0.91161
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,3,0.08619,0.85910,0.96088,0.91251
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,4,0.08582,0.85969,0.96093,0.91289
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,5,0.08568,0.86033,0.96088,0.91325
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,6,0.08542,0.86081,0.96131,0.91343
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,7,0.08524,0.86001,0.96088,0.91310
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,8,0.08509,0.86070,0.96115,0.91344
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,9,0.08497,0.86102,0.96131,0.91358
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,10,0.08487,0.86113,0.96147,0.91371
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,11,0.08478,0.86150,0.96147,0.91388
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,12,0.08475,0.86134,0.96141,0.91382
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,13,0.08468,0.86140,0.96131,0.91387
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,14,0.08463,0.86156,0.96120,0.91393
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,15,0.08461,0.86182,0.96088,0.91402
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,16,0.08464,0.86166,0.96115,0.91396
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,17,0.08454,0.86134,0.96131,0.91379
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,18,0.08455,0.86065,0.96125,0.91346
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,19,0.08457,0.86070,0.96131,0.91343
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,20,0.08456,0.86049,0.96125,0.91336
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,21,0.08449,0.86124,0.96141,0.91381
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,22,0.08450,0.86113,0.96152,0.91375
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,23,0.08445,0.86124,0.96120,0.91381
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,24,0.08445,0.86124,0.96141,0.91380
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,25,0.08443,0.86092,0.96115,0.91366
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,26,0.08439,0.86124,0.96125,0.91381
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,27,0.08436,0.86070,0.96147,0.91362
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,28,0.08432,0.86140,0.96163,0.91402
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,29,0.08431,0.86166,0.96147,0.91413
+"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",4,30,0.08430,0.86166,0.96147,0.91412

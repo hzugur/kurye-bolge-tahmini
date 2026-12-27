@@ -1,0 +1,68 @@
+{
+  "RF": {
+    "params": {
+      "max_features": 0.5,
+      "max_samples": 0.5,
+      "min_samples_leaf": 10,
+      "n_estimators": 200
+    },
+    "cv_hit1": 0.8600074896861605,
+    "cv_hit1_std": 0.00670795366827624,
+    "cv_hit3": 0.9598477224791697,
+    "cv_mrr": 0.9128834436017861
+  },
+  "XGB": {
+    "params": {
+      "n_estimators": 1998,
+      "learning_rate": 0.1,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 10,
+      "tree_method": "hist",
+      "eval_metric": "logloss",
+      "max_depth": 6,
+      "scale_pos_weight": 9.875711069295946
+    },
+    "cv_hit1": 0.8619364996421599,
+    "cv_hit1_std": 0.00660295243952304,
+    "cv_hit3": 0.9591846389488999,
+    "cv_mrr": 0.9136768408215945
+  },
+  "B2_cv": {
+    "hit1": 0.7516286575015028,
+    "hit3": 0.936955639080651,
+    "mrr": 0.8479474822575497
+  },
+  "meta": {
+    "n_folds": 5,
+    "seed": 42,
+    "neg_pos": 9.875711069295946,
+    "features": [
+      "tt_min",
+      "tt_mean",
+      "tt_min_rank",
+      "tt_min_gap",
+      "tt_min_rem",
+      "tt_mean_rem",
+      "tt_min_rem_rank",
+      "tt_min_rem_gap",
+      "visited",
+      "cand_n_stops",
+      "cand_n_remaining",
+      "geo_dist_km",
+      "depot_dist_km",
+      "zid_same_l1",
+      "zid_same_l1n1",
+      "zid_same_l1n1n2",
+      "zid_d_n1",
+      "zid_d_n2",
+      "zid_d_l2",
+      "zid_rank_diff",
+      "progress",
+      "n_unvisited_zones",
+      "n_candidates"
+    ],
+    "toplam_sure_sn": 5777.897758960724,
+    "tepe_bellek_mb": 1347.10546875
+  }
+}

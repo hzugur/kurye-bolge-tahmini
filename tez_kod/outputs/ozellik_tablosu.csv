@@ -1,0 +1,24 @@
+ozellik,duzey,tanim
+tt_min,aday,"Mevcut bloğun son durağından adayın duraklarına travel_times süresinin minimumu (sn). ""En yakın zone"" baseline'ı buna dayanır."
+tt_mean,aday,Aynı sürelerin adayın tüm duraklarına ortalaması (sn).
+tt_min_rank,aday,tt_min'e göre karar noktasındaki adaylar arasında sıra (1 = en yakın; eşitlikte en küçük sıra).
+tt_min_gap,aday,tt_min − karar noktasındaki en küçük tt_min (sn); en yakına göre fazladan süre.
+tt_min_rem,aday,"tt_min, yalnız adayın henüz teslim edilmemiş durakları üzerinden (sn); kalan durak yoksa NaN."
+tt_mean_rem,aday,"tt_mean, yalnız henüz teslim edilmemiş duraklar üzerinden (sn); kalan durak yoksa NaN."
+tt_min_rem_rank,aday,"tt_min_rem'e göre sıra, yalnız kalan durağı olan adaylar arasında (1 = en yakın); yoksa NaN."
+tt_min_rem_gap,aday,tt_min_rem − karar noktasındaki en küçük tt_min_rem (sn); yoksa NaN.
+visited,aday,1 = aday zone mevcut bloktan önceki bir blokta ziyaret edilmiş (yalnız geçmiş sıra).
+cand_n_stops,aday,Adayın rotadaki toplam durak sayısı (hareket öncesi bilinir).
+cand_n_remaining,aday,Adayın karar anında henüz teslim edilmemiş durak sayısı (toplam − geçmişte teslim edilen).
+geo_dist_km,aday,Mevcut zone merkezi ile aday zone merkezi arası haversine mesafe (km); merkez = zone duraklarının ortalama enlem/boylamı.
+depot_dist_km,aday,Aday zone merkezinin istasyona (depo) haversine mesafesi (km).
+zid_same_l1,aday,zone_id H-N.MX biçiminde; 1 = aday ile mevcut zone aynı harf bölgesinde (H).
+zid_same_l1n1,aday,1 = aynı üst bölge (H-N aynı).
+zid_same_l1n1n2,aday,1 = aynı alt bölge (H-N.M aynı).
+zid_d_n1,aday,|N farkı| (üst numara farkı); harf bölgesi farklıysa NaN.
+zid_d_n2,aday,|M farkı| (alt numara farkı); üst bölge farklıysa NaN.
+zid_d_l2,aday,|X harf farkı| (alfabetik sıra farkı); üst bölge farklıysa NaN.
+zid_rank_diff,aday,Rotadaki zone_id'ler sözlük sırasına dizildiğinde aday sırası − mevcut zone sırası (işaretli).
+progress,karar,Rotada ilerleme oranı: teslim edilen durak / (toplam durak − 1).
+n_unvisited_zones,karar,Karar anında hiç ziyaret edilmemiş zone sayısı (mevcut zone hariç).
+n_candidates,karar,Karar noktasındaki aday sayısı (rotadaki zone sayısı − 1).

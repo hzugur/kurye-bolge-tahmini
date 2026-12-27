@@ -1,0 +1,11 @@
+model,ayar,hit1,hit1_std,hit3,mrr,logloss,epoch,sure_sn
+B2,-,0.75163,0.00419,0.93696,0.84795,,,
+LR,"{""log"": false, ""alpha"": 100.0}",0.84278,0.00482,0.95373,0.90142,0.11493,,3.47890
+LR,"{""log"": false, ""alpha"": 1.0}",0.84326,0.00497,0.95410,0.90177,0.11463,,4.34715
+LR,"{""log"": true, ""alpha"": 100.0}",0.78954,0.00413,0.95674,0.87553,0.10658,,2.98506
+LR,"{""log"": true, ""alpha"": 1.0}",0.79339,0.00415,0.95680,0.87745,0.10652,,3.02268
+MLP,"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0.85899,0.00748,0.96111,0.91275,0.08725,30.00000,
+MLP,"{""log"": true, ""hidden_layer_sizes"": [32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0.85879,0.00753,0.96111,0.91266,0.08737,30.00000,
+MLP,"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0.85923,0.00766,0.96150,0.91290,0.08677,25.00000,
+MLP,"{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.01, ""batch_size"": 512, ""learning_rate_init"": 0.001}",0.85921,0.00710,0.96135,0.91289,0.08668,30.00000,
+"MLP (seçilen, baştan)","{""log"": true, ""hidden_layer_sizes"": [64, 32], ""alpha"": 0.0001, ""batch_size"": 512, ""learning_rate_init"": 0.001, ""max_iter"": 25}",0.85727,0.00602,0.96130,0.91199,0.08671,,38.89893

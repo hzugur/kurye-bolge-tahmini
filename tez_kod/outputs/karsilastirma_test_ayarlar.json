@@ -1,0 +1,34 @@
+{
+  "RF": {
+    "max_features": 0.5,
+    "max_samples": 0.5,
+    "min_samples_leaf": 10,
+    "n_estimators": 200
+  },
+  "XGB": {
+    "n_estimators": 1998,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 10,
+    "tree_method": "hist",
+    "eval_metric": "logloss",
+    "max_depth": 6,
+    "scale_pos_weight": 9.875711069295946
+  },
+  "LR": {
+    "log": false,
+    "alpha": 1.0
+  },
+  "MLP": {
+    "log": true,
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "alpha": 0.0001,
+    "batch_size": 512,
+    "learning_rate_init": 0.001,
+    "max_iter": 25
+  }
+}

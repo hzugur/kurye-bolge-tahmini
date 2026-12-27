@@ -1,0 +1,22 @@
+# Ham veri (3,3 GB, README'deki adresten indirilir)
+amazon_delivery_dataset/
+
+# Ara tablolar, scriptler yeniden üretir
+*.parquet
+tez_kod/outputs/limit_*/
+tez_kod/outputs/oran_skorlar/
+tez_kod/outputs/*_log.txt
+tez_kod/outputs/hp_cv_katlar_parca.csv
+modeller/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Kişisel / yerel
+.env*
+.vscode/
+.claude/
+CLAUDE.md
